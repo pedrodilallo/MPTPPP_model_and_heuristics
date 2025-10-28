@@ -1,0 +1,2 @@
+objective_value,termination_condition,number_of_variables,number_of_constraints,mip_gap,runtime,best_bound,node_count
+380.43999999999994,maxTimeLimit,10437,358838,6.153375039428031,3600.148369073868,2721.43,

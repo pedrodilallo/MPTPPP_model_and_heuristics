@@ -1,0 +1,2 @@
+objective_value,termination_condition,number_of_variables,number_of_constraints,mip_gap,runtime,best_bound,node_count
+35.550000000000004,resourceInterrupt,20907,1031618,118.67904360056258,1540.2185440063477,4254.59,
